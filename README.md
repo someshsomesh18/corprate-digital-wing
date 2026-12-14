@@ -26,12 +26,4 @@ Features
 
 Technologies Used
 
-Add the technologies used in your project here (for example, HTML, CSS, JavaScript, React).
-
-Developer
-
-someshsomesh18
-
----
-
-Thank you for visiting Corporate Digital Wing!
+Add the technologies used in your project here  HTML, CSS, JavaScript,
