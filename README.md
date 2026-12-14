@@ -1,29 +1,10 @@
 Corporate Digital Wing
 
-Corporate Digital Wing — Project
+Overview
 
-Welcome to Corporate Digital Wing!
-
-This project is a web-based application developed as part of a development sprint.
+Corporate Digital Wing is a web-based project developed as part of Sprint 01. It focuses on creating a simple, user-friendly digital platform.
 
 Live Website
 
-"Visit Corporate Digital Wing" (https://corprate-digital-wing.vercel.app)
+https://corprate-digital-wing.vercel.app
 
-Project Information
-
-- Project Name: Corporate Digital Wing
-- Repository: corprate-digital-wing
-- Branch: main
-- Deployment: Vercel
-
-Features
-
-- Responsive web design
-- User-friendly interface
-- Modern web development
-- Online deployment using Vercel
-
-Technologies Used
-
-Add the technologies used in your project here  HTML, CSS, JavaScript,
