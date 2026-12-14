@@ -1,0 +1,506 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b1220;
+    color: white;
+}
+
+h1 {
+    font-size: 48px;
+    color: #a7f36b;
+    text-align: center;
+    margin-top: 150px;
+}
+
+p {
+    text-align: center;
+    margin-top: 20px;
+    color: #aab7c8;
+    font-size: 18px;
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 7%;
+
+    background: #0b1220;
+    border-bottom: 1px solid #263449;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    text-decoration: none;
+    font-size: 30px;       
+    font-weight: 900;      
+    color: #ffffff;        
+    cursor: pointer;
+    letter-spacing: 1px;   
+}
+
+.logo span {
+    color: #7CFF6B;        
+}
+
+.logo:hover {
+    opacity: 0.85;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+}
+
+.nav-links a:hover {
+    color: #a7f36b;
+}
+
+.theme-toggle,
+.menu-toggle {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 600px;
+    padding: 120px 10%;
+    background: linear-gradient(
+        135deg,
+        #0b1220,
+        #1e4385
+    );
+}
+
+.hero p {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    text-align: left;
+    margin: 0;
+    color: white;
+    max-width: 800px;
+    font-size: clamp(40px, 6vw, 65px);
+}
+
+.hero h1 span {
+    color: #a7f36b;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 25px;
+
+    background: #a7f36b;
+    color: #101820;
+
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+}
+
+/* ABOUT SECTION */
+
+.section {
+    padding: 90px 9%;
+}
+
+.about {
+    background: #101b2d;
+}
+
+.eyebrow {
+    color: #a7f36b;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.about h2 {
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.about p:last-child {
+    max-width: 750px;
+    line-height: 1.9;
+    color: #aab7c8;
+}
+
+/* SERVICES */
+
+.services {
+    background: #0b1220;
+}
+
+.services h2 {
+    font-size: 40px;
+    margin: 20px 0 35px;
+}
+
+.service-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.service-card {
+    background: #16263d;
+
+    padding: 35px;
+
+    border-radius: 12px;
+
+    border: 1px solid #263449;
+
+    transition: 0.3s ease;
+}
+
+.service-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #a7f36b;
+}
+
+.service-card p {
+    color: #aab7c8;
+    line-height: 1.8;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,0.3);
+}
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+    background: #101b2d;
+}
+
+.contact h2 {
+    font-size: 40px;
+    margin: 20px 0;
+}
+
+.contact p {
+    color: #738baa;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 35px 7%;
+
+    background: #070d17;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer h3 span {
+    color: #a7f36b;
+}
+
+.footer p {
+    color: #aab7c8;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+}
+
+.social-links a {
+    color: white;
+    text-decoration: none;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        padding: 25px;
+
+        background: #0b1220;
+
+        flex-direction: column;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .hero {
+        padding: 80px 7%;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about h2,
+    .services h2,
+    .contact h2 {
+        font-size: 32px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+.contact-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.contact-cta {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #B8F36B;
+    color: #142B16;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.contact-cta:hover {
+    transform: translateY(-3px);
+}
+
+.phone-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    color: inherit;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.phone-cta span {
+    font-size: 15px;
+}
+
+.phone-cta:hover {
+    opacity: 0.75;
+}
+
+.linkedin-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: inherit;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.linkedin-link i {
+    font-size: 24px;
+    color: #0A66C2;
+}
+
+.linkedin-link:hover {
+    opacity: 0.8;
+}
+
+/* LIGHT THEME */
+
+body.light {
+    background-color: #f5f7fb;
+    color: #172033;
+}
+
+body.light .navbar {
+    background-color: #ffffff;
+}
+
+body.light .services {
+    background-color: #f5f7fb;
+}
+
+body.light .service-card {
+    background-color: #ffffff;
+    border-color: #dce3ed;
+}
+
+body.light .footer {
+    background-color: #e8eef7;
+}
+
+body.light .service-card p,
+body.light .footer p {
+    color: #475569;
+}
+
+body.light .social-links a {
+    color: #172033;
+}
+
+
+/* ===== PRODESK IT NEW PREMIUM LIGHT THEME ===== */
+
+body.light {
+    background-color: #F5F4ED;
+    color: #172B3A;
+}
+
+/* Navbar */
+body.light .navbar {
+    background: #FFFFFF;
+    border-bottom: 1px solid #E4E8DF;
+}
+
+body.light .navbar a {
+    color: #172B3A;
+}
+
+/* Hero */
+body.light .hero {
+    background: linear-gradient(135deg, #E7EEE7, #F5F4ED);
+    color: #172B3A;
+}
+
+body.light .hero h1 {
+    color: #172B3A;
+}
+
+body.light .hero p {
+    color: #52665C;
+}
+
+/* About */
+body.light .about {
+    background-color: #F5F4ED;
+    color: #172B3A;
+}
+
+body.light .about p {
+    color: #52665C;
+}
+
+/* Services */
+body.light .services {
+    background-color: #E7EEE7;
+    color: #172B3A;
+}
+
+body.light .services h2 {
+    color: #172B3A;
+}
+
+/* Service cards */
+body.light .service-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E0E7DE;
+    box-shadow: 0 8px 25px rgba(23, 43, 58, 0.07);
+}
+
+body.light .service-card h3 {
+    color: #172B3A;
+}
+
+body.light .service-card p {
+    color: #52665C;
+}
+
+/* Contact */
+body.light .contact {
+    background: linear-gradient(135deg, #E7EEE7, #F5F4ED);
+    color: #172B3A;
+}
+
+body.light .contact h2 {
+    color: #172B3A;
+}
+
+body.light .contact p {
+    color: #52665C;
+}
+
+/* Footer */
+body.light .footer {
+    background-color: #172B3A;
+    color: #FFFFFF;
+}
+
+body.light .footer p,
+body.light .footer a {
+    color: #E7EEE7;
+}
+
+/* Theme button */
+body.light .theme-toggle {
+    background: #172B3A;
+    color: #FFFFFF !important;
+}
